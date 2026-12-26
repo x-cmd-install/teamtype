@@ -38,22 +38,22 @@ Total: **12,379** lines of code across **55** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,007 · **Forks**: 61 · **Open issues**: 306 · **Contributors**: 23
+- **Stars**: 2,008 · **Forks**: 61 · **Open issues**: 307 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 285 · **Open PRs**: 9 · **Closed issues**: 207 · **Open issues**: 99 · **Commits**: 1930
+- **Releases**: 11 · **Merged PRs**: 285 · **Open PRs**: 9 · **Closed issues**: 207 · **Open issues**: 100 · **Commits**: 1930
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 7 | 1 | 2 | 6 | 13 |
-| last60d | 2026-10-25 | 1 | 9 | 1 | 2 | 6 | 20 |
-| 90d | 2026-09-25 | 1 | 18 | 2 | 3 | 8 | 32 |
-| last180d | 2026-06-27 | 2 | 37 | 5 | 8 | 13 | 104 |
-| 360d | 2025-12-29 | 3 | 104 | 8 | 25 | 30 | 329 |
-| last720d | 2025-01-03 | 8 | 191 | 9 | 80 | 75 | 801 |
+| 30d | 2026-11-26 | 0 | 6 | 1 | 2 | 7 | 13 |
+| last60d | 2026-10-27 | 1 | 9 | 1 | 2 | 7 | 20 |
+| 90d | 2026-09-27 | 1 | 17 | 2 | 3 | 9 | 32 |
+| last180d | 2026-06-29 | 2 | 36 | 5 | 8 | 14 | 104 |
+| 360d | 2025-12-31 | 3 | 104 | 8 | 25 | 31 | 329 |
+| last720d | 2025-01-05 | 8 | 191 | 9 | 80 | 76 | 801 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for teamtype lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:17:56Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:53:00Z._
