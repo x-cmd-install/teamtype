@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 8018718,
       "digest": "sha256:e458696903536ba59f2ee4d0bcac9e09b8f695426e038b426dc61875c697ff44",
-      "download_count": 289,
+      "download_count": 294,
       "created_at": "2026-10-28T10:17:19Z",
       "updated_at": "2026-10-28T10:17:20Z",
       "browser_download_url": "https://github.com/teamtype/teamtype/releases/download/v0.9.3/teamtype-x86_64-unknown-linux-musl.tar.gz"
