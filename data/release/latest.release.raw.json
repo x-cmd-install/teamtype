@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7416031,
       "digest": "sha256:f3ef5ecc2a0aa92b094e8ee13ff8cd3134ef7601fef728ad998d5201015466f2",
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2026-10-28T10:17:20Z",
       "updated_at": "2026-10-28T10:17:20Z",
       "browser_download_url": "https://github.com/teamtype/teamtype/releases/download/v0.9.3/teamtype-aarch64-unknown-linux-musl.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 13950109,
       "digest": "sha256:e044ea41d62aa2a63a7d0ae4b33b271e0b2ed07e0d659882a0a704ee9b2ef2ce",
-      "download_count": 23,
+      "download_count": 24,
       "created_at": "2026-10-28T10:22:23Z",
       "updated_at": "2026-10-28T10:22:24Z",
       "browser_download_url": "https://github.com/teamtype/teamtype/releases/download/v0.9.3/teamtype-universal-apple-darwin.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 8018718,
       "digest": "sha256:e458696903536ba59f2ee4d0bcac9e09b8f695426e038b426dc61875c697ff44",
-      "download_count": 312,
+      "download_count": 313,
       "created_at": "2026-10-28T10:17:19Z",
       "updated_at": "2026-10-28T10:17:20Z",
       "browser_download_url": "https://github.com/teamtype/teamtype/releases/download/v0.9.3/teamtype-x86_64-unknown-linux-musl.tar.gz"
